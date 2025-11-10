@@ -1,0 +1,147 @@
+/* Universal reset to remove default margins and padding */
+* {
+    margin: 0;
+    padding: 0;
+    /* Makes sure padding and border are included in element's total width/height */
+    box-sizing: border-box;
+    /* Default font stack for better cross-platform compatibility */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Styling for the body element */
+body {
+    /* Flexbox layout to center content */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* Minimum height of 100% of viewport height */
+    min-height: 100vh;
+    /* Background color */
+    background: lightslategray;
+}
+
+/* Calculator container styling */
+.calculator {
+    /* Background color */
+    background: blueviolet;
+    /* Rounded corners */
+    border-radius: 20px;
+    /* Internal spacing */
+    padding: 25px;
+    /* Fixed width */
+    width: 320px;
+    /* Subtle shadow for depth */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+    /* Blur effect for modern look */
+    backdrop-filter: blur(10px);
+}
+
+/* Display section styling */
+.display {
+    /* Space below the display */
+    margin-bottom: 20px;
+}
+
+/* Result input field styling */
+#result {
+    /* Full width of container */
+    width: 100%;
+    /* Fixed height */
+    height: 70px;
+    /* Larger font size */
+    font-size: 2em;
+    /* Right-align text */
+    text-align: right;
+    /* Internal spacing */
+    padding: 10px 15px;
+    /* Remove default border */
+    border: none;
+    /* Rounded corners */
+    border-radius: 10px;
+    /* Light background */
+    background: #f8f9fa;
+    /* Inner shadow for inset effect */
+    box-shadow: inset 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Buttons container */
+.buttons {
+    /* Grid layout for buttons */
+    display: grid;
+    /* 4 equal columns */
+    grid-template-columns: repeat(4, 1fr);
+    /* Space between buttons */
+    gap: 12px;
+}
+
+/* Base button styling */
+button {
+    /* Internal spacing */
+    padding: 15px;
+    /* Font size */
+    font-size: 1.2em;
+    /* Remove default border */
+    border: none;
+    /* Rounded corners */
+    border-radius: 10px;
+    /* White background */
+    background: #fff;
+    /* Pointer cursor on hover */
+    cursor: pointer;
+    /* Smooth transitions for hover/active states */
+    transition: all 0.2s;
+    /* Subtle shadow */
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+/* Button press effect */
+button:active {
+    /* Slight downward movement */
+    transform: translateY(2px);
+    /* Reduce shadow when pressed */
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.1);
+}
+
+/* Operator buttons (+, -, *, /) */
+.operator {
+    background: #4a6cf7;
+    color: white;
+}
+
+/* Equals button */
+.equals {
+    background: #10b981;
+    color: white;
+    /* Span two rows */
+    grid-row: span 2;
+}
+
+/* Clear button */
+.clear {
+    background: #ef4444;
+    color: white;
+}
+
+/* Backspace button */
+.backspace {
+    background: #6b7280;
+    color: white;
+}
+
+/* Zero button - make it wider */
+.zero {
+    /* Span two columns */
+    grid-column: span 2;
+}
+
+/* Hover effects for all buttons */
+button:hover {
+    /* Slightly darken on hover */
+    filter: brightness(0.95);
+}
+
+/* Special hover effect for operator and special buttons */
+.operator:hover, .equals:hover, .clear:hover, .backspace:hover {
+    /* Slightly lighten on hover */
+    filter: brightness(1.1);
+}
